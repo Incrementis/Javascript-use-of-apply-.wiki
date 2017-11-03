@@ -63,7 +63,8 @@ function calculateSum()
 calculateSum.apply(null, [1,2,3]);
 
 ```
-the _**null**_ receiver in _**calculateSum.apply**_ could also be set with an object or keyword this
+:closed_book:
+The [_**null**_](https://developer.mozilla.org/en-US/docs/Glossary/Null) receiver in _**calculateSum.apply**_ could also be set with an object, keyword [_**this**_](https://github.com/Incrementis/Javascript-a-little-bit-about-this-/wiki)(see first code listing) or with [primitive values](https://github.com/Incrementis/Javascript-object-and-primitive-strings-/wiki)
 
 
 
