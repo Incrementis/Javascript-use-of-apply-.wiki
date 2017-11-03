@@ -3,15 +3,14 @@
 <sub>This repository is part of a larger <a href="https://github.com/Incrementis/Repository-INDEX-/wiki/Effective-Javascript">project!</a></sub>
 
 ***
-
+:closed_book:
 The Javascript [_**apply**_](https://developer.mozilla.org/de/docs/Web/JavaScript/Reference/Global_Objects/Function/apply) method is similar to the method [_**call**_](https://github.com/Incrementis/Javascript-call-methods-with-call-/wiki).
-
 The big difference is the ability of _**apply**_ to take an array of different numbers of arguments:
 
 ```javascript
 function manyArguments(a,b,c,d)
 {
-	return a + b + c + d;
+    return a + b + c + d;
 }
 
 //Outputs 10
