@@ -8,6 +8,29 @@ The Javascript [_**apply**_](https://developer.mozilla.org/de/docs/Web/JavaScrip
 
 The big difference is the ability of apply to take an array of arguments.
 
-This is important for example _variadic_ functions/methods or also known as _variable-arity_ function
+This is important for example [_variadic_ functions](https://en.wikipedia.org/wiki/Variadic_function) or also known as [_variable-arity_ functions](https://www.webopedia.com/TERM/A/arity.html).
+An example for a variadic function could be one which calculates the sum of a series of numbers:
+
+```javascript
+
+//Variadic Function
+function calculateSum(listOfNumbers)
+{
+    var sum = 0;
+  
+    for(var i = 0; i < listOfNumbers.length; i++)
+    {
+        sum+=listOfNumbers[i];
+    }
+  
+    return sum;
+}
+
+//Outputs Sum
+calculateSum([1,2,3]);
+
+```
+
+
 
 STILL IN WORK!!!
