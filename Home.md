@@ -45,12 +45,12 @@ With the use of _**arguments**_ and _**apply**_, the function _**calculateSum**_
 
 ```javascript
 
-//Variadic Function
+//Variadic Function - no parameter(s)
 function calculateSum()
 {
     var sum = 0;
   
-    //arguments is a local
+    //"arguments" is an implicit local variable which handles the arguments of its function
     for(var i = 0; i < arguments.length; i++)
     {
         sum += arguments[i];
