@@ -6,9 +6,19 @@
 
 The Javascript [_**apply**_](https://developer.mozilla.org/de/docs/Web/JavaScript/Reference/Global_Objects/Function/apply) method is similar to the method [_**call**_](https://github.com/Incrementis/Javascript-call-methods-with-call-/wiki).
 
-The big difference is the ability of apply to take an array of arguments.
+The big difference is the ability of _**apply**_ to take an array of different numbers of arguments:
 
-This is important for example [_variadic_ functions](https://en.wikipedia.org/wiki/Variadic_function) or also known as [_variable-arity_ functions](https://www.webopedia.com/TERM/A/arity.html).
+```javascript
+function manyArguments(a,b,c,d)
+{
+	return a + b + c + d;
+}
+
+//Outputs 10
+manyArguments.apply(this,[1,2,3,4]); 
+```
+
+This could be important for example [_variadic_ functions](https://en.wikipedia.org/wiki/Variadic_function) or also known as [_variable-arity_ functions](https://www.webopedia.com/TERM/A/arity.html).
 An example for a variadic function could be one which calculates the sum of a series of numbers:
 
 ```javascript
@@ -20,16 +30,41 @@ function calculateSum(listOfNumbers)
   
     for(var i = 0; i < listOfNumbers.length; i++)
     {
-        sum+=listOfNumbers[i];
+        sum += listOfNumbers[i];
     }
   
     return sum;
 }
 
-//Outputs Sum
+//Outputs 6
 calculateSum([1,2,3]);
+```
+
+
+With the use of _**arguments**_ and _**apply**_, the function _**calculateSum**_ could be written and called like follows:
+
+
+```javascript
+
+//Variadic Function
+function calculateSum()
+{
+    var sum = 0;
+  
+    //arguments is a local
+    for(var i = 0; i < arguments.length; i++)
+    {
+        sum += arguments[i];
+    }
+  
+    return sum;
+}
+
+//Outputs 6
+calculateSum.apply(null, [1,2,3]);
 
 ```
+the _**null**_ receiver in _**calculateSum.apply**_ could also be set with an object or keyword this
 
 
 
