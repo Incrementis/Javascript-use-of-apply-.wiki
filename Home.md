@@ -50,7 +50,8 @@ function calculateSum()
 {
     var sum = 0;
   
-    //"arguments" is an implicit local variable which handles the arguments of its function
+    //"arguments" is an implicit local variable 
+    //which handles the arguments of its function
     for(var i = 0; i < arguments.length; i++)
     {
         sum += arguments[i];
