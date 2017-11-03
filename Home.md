@@ -17,7 +17,7 @@ function manyArguments(a,b,c,d)
 manyArguments.apply(this,[1,2,3,4]); 
 ```
 
-This could be important for example [_variadic_ functions](https://en.wikipedia.org/wiki/Variadic_function) or also known as [_variable-arity_ functions](https://www.webopedia.com/TERM/A/arity.html).
+This could be important for the use of [_variadic_ functions](https://en.wikipedia.org/wiki/Variadic_function) or also known as [_variable-arity_ functions](https://www.webopedia.com/TERM/A/arity.html).
 An example for a variadic function could be one which calculates the sum of a series of numbers:
 
 ```javascript
