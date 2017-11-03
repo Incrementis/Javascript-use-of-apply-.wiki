@@ -72,4 +72,4 @@ The user interaction part should look like the content as seen below by starting
 
 ![ERROR: No image found!](https://github.com/Incrementis/Javascript-use-of-apply-/blob/master/wiki_images/Figure1.jpg)
 
-The colored areas are just for a better readability in the wiki and are not part of the content. To use the project just download the files and execute "index.html". Note that all files(folders "**wiki_images**" and "**PaintNET**" excluded) should be placed in the same folder so that the functionality of the code is guaranteed.
+The colored areas are just for a better readability in the wiki and are not part of the content. To use the project just download the files and execute "**index.html**". Note that all files(folders "**wiki_images**" and "**PaintNET**" excluded) should be placed in the same folder so that the functionality of the code is guaranteed.
