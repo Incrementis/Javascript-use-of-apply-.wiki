@@ -65,7 +65,7 @@ calculateSum.apply(null, [1,2,3]);
 
 ```
 :closed_book:
-The [_**null**_](https://developer.mozilla.org/en-US/docs/Glossary/Null) receiver in _**calculateSum.apply**_ could also be replaced with an object, keyword [_**this**_](https://github.com/Incrementis/Javascript-a-little-bit-about-this-/wiki)(see first code listing) or with [primitive values](https://github.com/Incrementis/Javascript-object-and-primitive-strings-/wiki).
+The [_**null**_](https://developer.mozilla.org/en-US/docs/Glossary/Null) receiver in _**calculateSum.apply**_ could also be replaced by an object, keyword [_**this**_](https://github.com/Incrementis/Javascript-a-little-bit-about-this-/wiki)(see first code listing) or by [primitive values](https://github.com/Incrementis/Javascript-object-and-primitive-strings-/wiki).
 
 ## Content
 The user interaction part should look like the content as seen below by starting "**index.html**" in a web browser.
