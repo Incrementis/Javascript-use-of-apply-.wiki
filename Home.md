@@ -2,6 +2,8 @@
 
 <sub>This repository is part of a larger <a href="https://github.com/Incrementis/Repository-INDEX-/wiki/Effective-Javascript">project!</a></sub>
 
+[:arrow_backward: PREVIOUS PROJECT](https://github.com/Incrementis/Javascript-call-methods-with-call-/wiki)|
+[NEXT PROJECT  :arrow_forward: ](https://github.com/Incrementis/Javascript-variadic-functions-and-arguments-/wiki)
 ***
 :closed_book:
 The Javascript [_**apply**_](https://developer.mozilla.org/de/docs/Web/JavaScript/Reference/Global_Objects/Function/apply) method is similar to the method [_**call**_](https://github.com/Incrementis/Javascript-call-methods-with-call-/wiki).
