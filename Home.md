@@ -1,6 +1,6 @@
 # Welcome to the Javascript-use-of-apply- wiki!
 
-<sub>This repository is part of a larger <a href="https://github.com/Incrementis/Repository-INDEX-/wiki/Effective-Javascript">project!</a></sub>
+<sub>This repository is part of a larger <a href="https://github.com/Incrementis/Repository-INDEX-/wiki/Effective-Javascript-Repositories">project!</a></sub>
 
 [:arrow_backward: PREVIOUS PROJECT](https://github.com/Incrementis/Javascript-call-methods-with-call-/wiki)|
 [NEXT PROJECT  :arrow_forward: ](https://github.com/Incrementis/Javascript-variadic-functions-and-arguments-/wiki)
